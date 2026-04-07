@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="Галерия с проекти на рекламна агенция Creative Ads.">
+    <meta name="author" content="Creative Ads">
+    <title>Creative Ads – Галерия</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+body {
+    font-family: "Trebuchet MS", Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    background: #fdfdfd;
+    color: #333;
+}
+h1, h2, h3 {
+    font-family: Arial, sans-serif;
+    margin: 20px 0 10px;
+    color: #222;
+}
+h1 {
+    font-size: 2em;
+}
+h2 {
+    font-size: 1.6em;
+    border-bottom: 2px solid #ffcc00;
+    padding-bottom: 5px;
+}
+h3 {
+    font-size: 1.3em;
+    color: #444;
+}
+a {
+    color: #222;
+    text-decoration: none;
+}
+a:hover {
+    color: #ffcc00;
+}
+header {
+    background: #222;
+    color: white;
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header .logo img {
+   height: 60px;
+    background: white;    
+    padding: 5px 10px;     
+    border-radius: 6px; 
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2em;
+}
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    gap: 20px;
+}
+nav ul li {
+    display: inline;
+}
+nav ul li a {
+    color: white;
+    font-weight: bold;
+    padding: 5px 10px;
+    border-radius: 4px;
+}
+nav ul li a:hover,
+nav ul li a.active {
+    background: #ffcc00;
+    color: #222;
+}
+main {
+    max-width: 1100px;
+    margin: 20px auto;
+    padding: 0 15px;
+}
+section {
+    margin-bottom: 40px;
+}
+p {
+    margin-bottom: 15px;
+}
+footer {
+    background: #222;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+footer a {
+    color: #ffcc00;
+}
+footer a:hover {
+    color: #fff;
+}
+footer p {
+    margin: 5px 0;
+}
+
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 15px;
+            padding: 20px;
+        }
+        .gallery img {
+            width: 100%;
+            height: auto;
+            border: 2px solid #ccc;
+            border-radius: 8px;
+            transition: transform 0.3s ease;
+        }
+        .gallery img:hover {
+            transform: scale(1.05);
+            border-color: #ffcc00;
+        }
+    </style>
+</head>
+<body>
+    <header>
+         <div class="logo">
+            <img src="images/logo.png" alt="logo">
+        <h1>Creative Ads</h1>
+         </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Начало</a></li>
+                <li><a href="AboutUS.html">За нас</a></li>
+                <li><a href="Services.html">Услуги</a></li>
+                <li><a href="News.html">Новини</a></li>
+                <li><a href="Gallery.html" class="active">Галерия</a></li>
+                <li><a href="Contact.html">Контакти</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section>
+            <h2>Нашите проекти</h2>
+            <p>Разгледайте някои от най-успешните кампании и дизайни, създадени от екипа на Creative Ads.</p>
+            
+            <div class="gallery">
+                <img src="images/brochure design.png" alt="brochure design">
+                <img src="images/logo gallery.png" alt="logo gallery">
+                <img src="images/banner1.png" alt="banner1">
+            </div>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2025 Creative Ads. Всички права запазени.</p>
+        <p>
+            <a href="index.html">Начало</a> | 
+            <a href="AboutUS.html">За нас</a> | 
+            <a href="Services.html">Услуги</a> | 
+            <a href="News.html">Новини</a> | 
+            <a href="Gallery.html">Галерия</a> | 
+            <a href="Contact.html">Контакти</a>
+        </p>
+        <p>Следвайте ни: 
+            <a href="https://www.facebook.com/groups/483125171045728/">Facebook</a> | 
+            <a href="https://www.instagram.com/georgi0820georgiev">Instagram</a>
+        </p>
+    </footer>
+</body>
+</html>

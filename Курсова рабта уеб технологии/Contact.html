@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="Контакти с рекламна агенция Creative Ads.">
+    <meta name="author" content="Creative Ads">
+    <title>Creative Ads – Контакти</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+body {
+    font-family: "Trebuchet MS", Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    background: #fdfdfd;
+    color: #333;
+}
+h1, h2, h3 {
+    font-family: Arial, sans-serif;
+    margin: 20px 0 10px;
+    color: #222;
+}
+h1 {
+    font-size: 2em;
+}
+h2 {
+    font-size: 1.6em;
+    border-bottom: 2px solid #ffcc00;
+    padding-bottom: 5px;
+}
+h3 {
+    font-size: 1.3em;
+    color: #444;
+}
+a {
+    color: #222;
+    text-decoration: none;
+}
+a:hover {
+    color: #ffcc00;
+}
+header {
+    background: #222;
+    color: white;
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+header .logo img {
+   height: 60px;
+    background: white;    
+    padding: 5px 10px;     
+    border-radius: 6px; 
+}
+header h1 {
+    margin: 0;
+    font-size: 2em;
+}
+nav ul {
+    list-style: none;
+    margin:  0;
+    padding: 0;
+    display: flex;
+    gap: 20px;
+}
+nav ul li {
+    display: inline;
+}
+nav ul li a {
+    color: white;
+    font-weight: bold;
+    padding: 5px 10px;
+    border-radius: 4px;
+}
+nav ul li a:hover,
+nav ul li a.active {
+    background: #ffcc00;
+    color: #222;
+}
+main {
+    max-width: 1100px;
+    margin: 20px auto;
+    padding: 0 15px;
+}
+section {
+    margin-bottom: 40px;
+}
+p {
+    margin-bottom: 15px;
+}
+footer {
+    background: #222;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+footer a {
+    color: #ffcc00;
+}
+footer a:hover {
+    color: #fff;
+}
+footer p {
+    margin: 5px 0;
+}
+
+@media (max-width: 768px) {
+    nav ul {
+        flex-direction: column;
+        gap: 10px;
+    }
+}
+        form {
+            max-width: 500px;
+            margin: 0 auto;
+            background: #f1f1f1;
+            padding: 20px;
+            border-radius: 8px;
+        }
+        form label {
+            display: block;
+            margin: 10px 0 5px;
+            font-weight: bold;
+        }
+        form input, form textarea {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+        }
+        form input[type="submit"] {
+            background: #222;
+            color: white;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+        form input[type="submit"]:hover {
+            background: #ffcc00;
+            color: #222;
+        }
+        .contact-info {
+            text-align: center;
+            margin: 20px 0;
+        }
+        iframe {
+            display: block;
+            margin: 20px auto;
+            border: 0;
+            width: 100%;
+            max-width: 600px;
+            height: 300px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+          <div class="logo">
+            <img src="images/logo.png" alt="logo">
+        <h1>Creative Ads</h1>
+          </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Начало</a></li>
+                <li><a href="AboutUS.html">За нас</a></li>
+                <li><a href="Services.html">Услуги</a></li>
+                <li><a href="News.html">Новини</a></li>
+                <li><a href="Gallery.html">Галерия</a></li>
+                <li><a href="Contact.html" class="active">Контакти</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section class="contact-info">
+            <h2>Свържете се с нас</h2>
+            <p><strong>Адрес:</strong> гр. Варна, бул. Княз Борис I-ви 77</p>
+            <p><strong>Телефон:</strong> +359 888 123 456</p>
+            <p><strong>Email:</strong> info@creativeads.bg</p>
+        </section>
+        <section>
+            <h3>Форма за контакт</h3>
+            <form action="mailto:info@creativeads.bg" method="post" enctype="text/plain">
+                <label for="name">Име:</label>
+                <input type="text" id="name" name="name" required>
+
+                <label for="email">Имейл:</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="message">Съобщение:</label>
+                <textarea id="message" name="message" rows="5" required></textarea>
+                <input type="submit" value="Изпрати">
+            </form>
+        </section>
+
+        <section>
+            <h3>Нашият офис</h3>
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d11630.578139144267!2d27.912105864134492!3d43.21694448801509!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x40a4540939dfa6d5%3A0x3d401ef3c09a59bf!2z0JjQutC-0L3QvtC80LjRh9C10YHQutC4INGD0L3QuNCy0LXRgNGB0LjRgtC10YIgLSDQktCw0YDQvdCw!5e0!3m2!1sbg!2sbg!4v1757196101871!5m2!1sbg!2sbg"
+             width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2025 Creative Ads. Всички права запазени.</p>
+        <p>
+            <a href="index.html">Начало</a> | 
+            <a href="AboutUS.html">За нас</a> | 
+            <a href="Services.html">Услуги</a> | 
+            <a href="News.html">Новини</a> | 
+            <a href="Gallery.html">Галерия</a> | 
+            <a href="Contact.html">Контакти</a>
+        </p>
+        <p>Следвайте ни: 
+            <a href="https://www.facebook.com/groups/483125171045728/">Facebook</a> | 
+            <a href="https://www.instagram.com/georgi0820georgiev">Instagram</a>
+        </p>
+    </footer>
+</body>
+</html>
